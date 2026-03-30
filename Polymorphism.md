@@ -18,4 +18,7 @@ public:
 }
 
 ```
- 
+## Common Mistakes
+* Overusing Inheritance
+* Forgetting to use virtual key word
+* Improper usage of base class pointers
