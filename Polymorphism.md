@@ -1,4 +1,3 @@
-# Polymorphism
 ## Definition
 Polymorphism in OOP allows a function or method to have the same name or logic with only slight differences, but behave differently based on input. There are two different types of polymorphism, static and dynamic. Static polymorphism is resolved at compile-time and is used with function and operator overloading. Dynamic polymorphism is resolved at run-time and used for function overriding and virtual functions. 
 ## Purpose
