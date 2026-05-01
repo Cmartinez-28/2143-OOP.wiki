@@ -16,7 +16,7 @@ public:
 ```
 ## Common Mistakes
 * Thinking variable names are required when creating constructors
-* Not creating enough constructors for the different ways the class can be used
+* Not creating enough constructors for the different ways the class is used
 ## Related Concepts
 * Classes
 * Polymorphism
