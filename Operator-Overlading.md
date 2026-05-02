@@ -29,3 +29,10 @@ Point operator-(const Point &rhs)
    return Point(x-rhs.x, y-rhs.y);
 }
 ```
+## Common Mistakes
+* Overloading operators that should not be changed, such as && or ||
+* Creating non-intuitive behavior (using + for subtraction)
+## Related Concepts
+* Method Overloading
+* Friend Keyword
+* Private Members
