@@ -35,4 +35,4 @@ Point operator-(const Point &rhs)
 ## Related Concepts
 * Method Overloading
 * Friend Keyword
-* Controlled Access
+* Access Modifiers
